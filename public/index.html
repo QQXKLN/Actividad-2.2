@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Contacto - Actividad 6</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+    <form action="/enviar-solicitud" method="POST">
+        <h2>Enviar Solicitud</h2>
+        <div>
+            <label>Nombre:</label>
+            <input type="text" name="nombre" required>
+        </div>
+        <div>
+            <label>Email:</label>
+            <input type="email" name="email" required>
+        </div>
+        <div>
+            <label>Mensaje:</label>
+            <textarea name="mensaje" rows="4" required></textarea>
+        </div>
+        <button type="submit">Enviar a Base de Datos</button>
+    </form>
+
+</body>
+</html>
